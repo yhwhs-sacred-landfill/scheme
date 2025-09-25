@@ -1,0 +1,2 @@
+build:
+	guile hello.scm
